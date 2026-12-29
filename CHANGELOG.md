@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v1.4.2] - 2026-12-28
+
+Maintenance release.
+
+### Changed
+- Updated Bubble Tea to v2.4.1, Glamour to v2.1.0, and Sentry Go to v0.50.1.
+- Updated x/ansi to v0.12.2, go-colorful to v1.5.0, x/term to v0.49.0, and related transitive dependencies.
+
 ## [v1.4.1] - 2026-11-22
 
 ### Added
